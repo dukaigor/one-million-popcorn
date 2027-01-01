@@ -1,0 +1,26 @@
+ONE MILLION POPCORN
+Condiții pentru jucător
+
+Folosind jocul, accepți aceste condiții. Dacă nu ești de acord, nu îl folosi și șterge-l.
+
+1. Jocul este gratuit. Îl poți instala pe calculatoarele tale, îl poți juca și îl poți arăta în LIVE-uri și în clipuri, inclusiv dacă acestea îți aduc bani.
+
+2. Autorul și distribuitorul jocului este Duca Igor, Moldova, sub numele TTDUKA. Toate drepturile asupra jocului sunt rezervate. Primești numai dreptul de a-l folosi, nu și proprietatea asupra lui.
+
+3. Nu ai voie:
+- să vinzi, să închiriezi sau să pui în altă parte o copie a jocului; trimite linkul oficial;
+- să scoți din joc personaje, modele, imagini, sunete, muzică sau alte fișiere ca să le folosești separat;
+- să modifici jocul, să îl decompilezi sau să îl dezasamblezi, decât dacă legea îți dă voie;
+- să ștergi sau să ascunzi notele despre autori, drepturi și mărci;
+- să spui că jocul este făcut sau aprobat de Unity, Microsoft ori TikTok.
+
+4. Jocul conține componente Unity și Microsoft. Ele aparțin Unity, Microsoft și furnizorilor lor și se folosesc numai împreună cu jocul, așa cum au venit. Punctele 2, 3, 5 și 6 îi protejează și pe aceștia.
+
+5. Unele piese au licențele lor, scrise în CREDITE.txt și în notele terților de lângă joc. Pentru acele piese, licența lor are întâietate față de aceste condiții.
+
+6. Jocul este oferit așa cum este. Nu promitem că merge fără erori sau pe orice calculator. În măsura permisă de lege, Duca Igor (TTDUKA), Unity, Microsoft și furnizorii lor nu dau alte garanții și nu răspund pentru pagube. Drepturile pe care ți le dă legea rămân întregi.
+
+7. Dacă încalci aceste condiții, dreptul de a folosi jocul încetează și trebuie să îl ștergi.
+
+© 2027 Duca Igor · TTDUKA. Toate drepturile rezervate.
+Contact: ttduka.app
